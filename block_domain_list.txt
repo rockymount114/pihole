@@ -463,3 +463,5 @@ discordapp.com
 discord.com
 user-subscription.com
 ajcloud.net
+moengage.com
+resideo.com
